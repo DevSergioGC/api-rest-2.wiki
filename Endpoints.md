@@ -7,3 +7,5 @@
 | /api/product   | POST | Create a new product and save it in the database | |
 | /api/product/[productId] | PUT | Update a product | name, price, description, categoryId |
 | /api/product/[productId] | DELETE  | Delete a product | |
+
+# Category Endpoints
